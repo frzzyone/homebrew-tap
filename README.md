@@ -1,9 +1,9 @@
 # frzzyone/homebrew-tap
 
-Homebrew casks for [OpenKey Next](https://github.com/frzzyone/openkey-next), a maintained continuation of the OpenKey Vietnamese input method for macOS.
+Homebrew casks for [Tinykey](https://github.com/frzzyone/tinykey), a small open-source Vietnamese input method for macOS, continuing OpenKey.
 
 ```sh
-brew install --cask frzzyone/tap/openkey-next
+brew install --cask frzzyone/tap/tinykey
 ```
 
-Casks here are updated automatically by the OpenKey Next release workflow.
+Casks here are updated automatically by the Tinykey release workflow.
