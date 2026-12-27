@@ -1,4 +1,4 @@
-# Every hour, point the Tinyfin, TinyMail and TinyStream casks at their latest releases.
+# Every hour, point the Tinyfin, Tinymail and Tinystream casks at their latest releases.
 # To run it right after a release: gh workflow run update-casks.yml -R frzzyone/homebrew-tap
 
 name: Update casks
