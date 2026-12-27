@@ -1,9 +1,9 @@
 cask "tinystream" do
-  version "0.1.0"
-  sha256 "ac4e2b6425ddb8940c6935533dca55dc16edabc136e2c184613dccea510590ca"
+  version "0.1.1"
+  sha256 "e9299475818a6fb01aef0432d75a6af1c665f70d8e0d394d10f50ca8ad4d0473"
 
-  url "https://github.com/frzzyone/tinystream/releases/download/v#{version}/TinyStream.zip"
-  name "TinyStream"
+  url "https://github.com/frzzyone/tinystream/releases/download/v#{version}/Tinystream.zip"
+  name "Tinystream"
   desc "Player for Ace Stream links"
   homepage "https://github.com/frzzyone/tinystream"
 
@@ -15,7 +15,7 @@ cask "tinystream" do
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
-  app "TinyStream.app"
+  app "Tinystream.app"
 
   uninstall quit: "com.frzzy.tinystream"
 
