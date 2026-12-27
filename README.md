@@ -14,6 +14,12 @@ brew install --cask frzzyone/tap/tinyfin
 brew install --cask frzzyone/tap/tinykey
 ```
 
+[TinyMail](https://github.com/frzzyone/tinymail), your newest JMAP mail in the menu bar:
+
+```sh
+brew install --cask frzzyone/tap/tinymail
+```
+
 [TinyStream](https://github.com/frzzyone/tinystream), a small Ace Stream player for Apple silicon Macs:
 
 ```sh
