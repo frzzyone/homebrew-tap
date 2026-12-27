@@ -14,4 +14,10 @@ brew install --cask frzzyone/tap/tinyfin
 brew install --cask frzzyone/tap/tinykey
 ```
 
+[TinyStream](https://github.com/frzzyone/tinystream), a small Ace Stream player for Apple silicon Macs:
+
+```sh
+brew install --cask frzzyone/tap/tinystream
+```
+
 Tinykey's cask is updated automatically by its release workflow.
