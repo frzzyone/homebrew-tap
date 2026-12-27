@@ -1,6 +1,6 @@
 cask "tinykey" do
-  version "2.1.2"
-  sha256 "52a8b198d126fdbd6bcea6419f29f63abf7d75004b882f9b6fae2e64192bcdba"
+  version "2.1.3"
+  sha256 "3f7dfb87bf9252fa8bbd1a71f755405a090fead046f0590e47c2c5484d8ac414"
 
   url "https://github.com/frzzyone/tinykey/releases/download/v#{version}/Tinykey.zip"
   name "Tinykey"
