@@ -26,4 +26,4 @@ brew install --cask frzzyone/tap/tinymail
 brew install --cask frzzyone/tap/tinystream
 ```
 
-Tinykey's cask is updated automatically by its release workflow.
+The casks update themselves: Tinykey's when it is released, the others within an hour or so.

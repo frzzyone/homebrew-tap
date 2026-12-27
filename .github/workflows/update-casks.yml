@@ -1,0 +1,29 @@
+# Every hour, point the Tinyfin, TinyMail and TinyStream casks at their latest releases.
+# To run it right after a release: gh workflow run update-casks.yml -R frzzyone/homebrew-tap
+
+name: Update casks
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-casks
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          status=0
+          ./update.sh || status=$?
+          git push
+          exit $status
