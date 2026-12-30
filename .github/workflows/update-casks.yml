@@ -1,4 +1,5 @@
-# Every hour, point the Tinyfin, Tinymail and Tinystream casks at their latest releases.
+# Point the Tinyfin, Tinymail and Tinystream casks at their latest releases.
+# Set to run hourly, but GitHub skips most runs: expect one every 4 to 9 hours.
 # To run it right after a release: gh workflow run update-casks.yml -R frzzyone/homebrew-tap
 
 name: Update casks
