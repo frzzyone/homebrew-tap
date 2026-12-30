@@ -1,6 +1,6 @@
 cask "tinystream" do
-  version "0.1.1"
-  sha256 "e9299475818a6fb01aef0432d75a6af1c665f70d8e0d394d10f50ca8ad4d0473"
+  version "0.1.2"
+  sha256 "e46ed0a9c7fe3b39f5f89a54fccc771080662afddfdaaf72d35f0e7ccd28a4c9"
 
   url "https://github.com/frzzyone/tinystream/releases/download/v#{version}/Tinystream.zip"
   name "Tinystream"
