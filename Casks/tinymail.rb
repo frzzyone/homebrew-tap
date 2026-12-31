@@ -1,6 +1,6 @@
 cask "tinymail" do
-  version "1.0.1"
-  sha256 "f593e88ffa18e6c732338e76fcce3d4ba8a2a1aa8930b8e08d8f19c333ecf5e6"
+  version "1.1"
+  sha256 "9f26585e8f57b0b40395944c78739527cd40e1211c96cbcb538d3e66b02753a4"
 
   url "https://github.com/frzzyone/tinymail/releases/download/v#{version}/Tinymail.zip"
   name "Tinymail"
