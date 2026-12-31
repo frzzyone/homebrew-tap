@@ -1,6 +1,6 @@
 cask "tinyfin" do
-  version "1.5.0"
-  sha256 "b0419ffc8937144ba3154ec806d5fb0f518171df44fd9ffd1de18f890ba4cf1a"
+  version "1.5.1"
+  sha256 "d2c69dd0b4df7915b5d3a32c24596363087fedcbcdab2fb442876cab697bcab0"
 
   url "https://github.com/frzzyone/tinyfin/releases/download/v#{version}/Tinyfin-#{version}.dmg"
   name "Tinyfin"
